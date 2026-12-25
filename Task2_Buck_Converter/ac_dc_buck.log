@@ -1,0 +1,16 @@
+LTspice 26.2.1 for Windows
+Circuit: C:\Users\91888\Documents\Task2_Buck_Converter\ac_dc_buck.net
+Start Time: Wed Dec 23 18:04:45 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+C:\Users\91888\Documents\Task2_Buck_Converter\ac_dc_buck.net
+C:\Users\91888\AppData\Local\LTspice\lib\cmp\standard.dio
+
+Total elapsed time: 5.140 seconds.

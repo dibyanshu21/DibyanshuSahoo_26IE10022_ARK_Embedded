@@ -1,0 +1,357 @@
+$date
+	Wed Dec 23 08:54:53 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module traffic_light_fsm_tb $end
+$var wire 3 ! side [2:0] $end
+$var wire 3 " main [2:0] $end
+$var reg 1 # clk $end
+$var reg 1 $ reset $end
+$var integer 32 % errors [31:0] $end
+$scope module uut $end
+$var wire 1 # clk $end
+$var wire 1 $ reset $end
+$var parameter 3 & GREEN $end
+$var parameter 4 ' MAIN_GREEN_CYCLES $end
+$var parameter 4 ( MAIN_YELLOW_CYCLES $end
+$var parameter 3 ) RED $end
+$var parameter 4 * SIDE_GREEN_CYCLES $end
+$var parameter 4 + SIDE_YELLOW_CYCLES $end
+$var parameter 2 , S_MAIN_GREEN $end
+$var parameter 2 - S_MAIN_YELLOW $end
+$var parameter 2 . S_SIDE_GREEN $end
+$var parameter 2 / S_SIDE_YELLOW $end
+$var parameter 3 0 YELLOW $end
+$var reg 3 1 main [2:0] $end
+$var reg 2 2 next_state [1:0] $end
+$var reg 3 3 side [2:0] $end
+$var reg 2 4 state [1:0] $end
+$var reg 4 5 timer [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10 0
+b11 /
+b10 .
+b1 -
+b0 ,
+b10 +
+b100 *
+b100 )
+b10 (
+b110 '
+b1 &
+$end
+#0
+$dumpvars
+bx 5
+bx 4
+bx 3
+bx 2
+bx 1
+b0 %
+1$
+0#
+bx "
+bx !
+$end
+#5000
+b100 !
+b100 3
+b1 "
+b1 1
+b0 2
+b0 5
+b0 4
+1#
+#10000
+0#
+#15000
+1#
+#20000
+0$
+0#
+#25000
+b1 5
+1#
+#30000
+0#
+#35000
+b10 5
+1#
+#40000
+0#
+#45000
+b11 5
+1#
+#50000
+0#
+#55000
+b100 5
+1#
+#60000
+0#
+#65000
+b1 2
+b101 5
+1#
+#70000
+0#
+#75000
+b10 "
+b10 1
+b0 5
+b1 4
+1#
+#80000
+0#
+#85000
+b10 2
+b1 5
+1#
+#90000
+0#
+#95000
+b1 !
+b1 3
+b100 "
+b100 1
+b0 5
+b10 4
+1#
+#100000
+0#
+#105000
+b1 5
+1#
+#110000
+0#
+#115000
+b10 5
+1#
+#120000
+0#
+#125000
+b11 2
+b11 5
+1#
+#130000
+0#
+#135000
+b10 !
+b10 3
+b0 5
+b11 4
+1#
+#140000
+0#
+#145000
+b0 2
+b1 5
+1#
+#150000
+0#
+#155000
+b100 !
+b100 3
+b1 "
+b1 1
+b0 5
+b0 4
+1#
+#160000
+0#
+#165000
+b1 5
+1#
+#170000
+0#
+#175000
+b10 5
+1#
+#180000
+0#
+#185000
+b11 5
+1#
+#190000
+0#
+#195000
+b100 5
+1#
+#200000
+0#
+#205000
+b1 2
+b101 5
+1#
+#210000
+0#
+#215000
+b10 "
+b10 1
+b0 5
+b1 4
+1#
+#220000
+0#
+#225000
+b10 2
+b1 5
+1#
+#230000
+0#
+#235000
+b1 !
+b1 3
+b100 "
+b100 1
+b0 5
+b10 4
+1#
+#240000
+0#
+#245000
+b1 5
+1#
+#250000
+0#
+#255000
+b10 5
+1#
+#260000
+0#
+#265000
+b11 2
+b11 5
+1#
+#270000
+0#
+#275000
+b10 !
+b10 3
+b0 5
+b11 4
+1#
+#280000
+0#
+#285000
+b0 2
+b1 5
+1#
+#290000
+0#
+#295000
+b100 !
+b100 3
+b1 "
+b1 1
+b0 5
+b0 4
+1#
+#300000
+0#
+#305000
+b1 5
+1#
+#310000
+0#
+#315000
+b10 5
+1#
+#320000
+0#
+#325000
+b11 5
+1#
+#330000
+0#
+#335000
+b100 5
+1#
+#340000
+0#
+#345000
+b1 2
+b101 5
+1#
+#350000
+0#
+#355000
+b10 "
+b10 1
+b0 5
+b1 4
+1#
+#360000
+0#
+#365000
+b10 2
+b1 5
+1#
+#370000
+0#
+#375000
+b1 !
+b1 3
+b100 "
+b100 1
+b0 5
+b10 4
+1#
+#380000
+0#
+#385000
+b1 5
+1#
+#390000
+0#
+#395000
+b10 5
+1#
+#400000
+1$
+0#
+#405000
+b100 !
+b100 3
+b1 "
+b1 1
+b0 2
+b0 5
+b0 4
+1#
+#410000
+0#
+#415000
+1#
+#420000
+0$
+0#
+#425000
+b1 5
+1#
+#430000
+0#
+#435000
+b10 5
+1#
+#440000
+0#
+#445000
+b11 5
+1#
+#450000
+0#
+#455000
+b100 5
+1#
+#460000
+0#
